@@ -1,0 +1,59 @@
+/* ==========================================================================
+   NIHONGO WRITE - THEME & VARIABLES
+   ========================================================================== */
+
+:root {
+  /* Light Theme (Washi Paper) */
+  --bg-primary: #fcfbf9;
+  --bg-secondary: #f4f1eb;
+  --bg-card: #ffffff;
+  --text-primary: #2a2a2c;
+  --text-secondary: #6e6e73;
+  --text-muted: #a1a1a6;
+  --accent-pink: #ff7a90;
+  --accent-pink-hover: #ff5e7e;
+  --accent-pink-light: #fff0f2;
+  --accent-green: #3e6b48;
+  --accent-green-hover: #2d5d36;
+  --accent-green-light: #eef5f0;
+  --accent-blue: #5e92c2;
+  --grid-line-color: #d2dee8;
+  --border-color: #e6e1d6;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 10px 30px rgba(160, 150, 130, 0.12);
+  --shadow-lg: 0 20px 40px rgba(120, 110, 90, 0.18);
+  --canvas-bg: #faf8f5;
+  --canvas-border: #2a2a2c;
+  
+  --font-ui: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-ja: 'Noto Serif JP', 'Noto Sans JP', serif;
+  
+  --transition-speed: 0.3s;
+  --border-radius-lg: 20px;
+  --border-radius-md: 12px;
+  --border-radius-sm: 8px;
+}
+
+/* Dark Theme overrides */
+body.dark-theme {
+  --bg-primary: #121214;
+  --bg-secondary: #1a1a1e;
+  --bg-card: #202024;
+  --text-primary: #f5f5f7;
+  --text-secondary: #a1a1a6;
+  --text-muted: #626264;
+  --accent-pink: #ff5e7e;
+  --accent-pink-hover: #ff7a90;
+  --accent-pink-light: #2d161a;
+  --accent-green: #488c3f;
+  --accent-green-hover: #5cb051;
+  --accent-green-light: #122111;
+  --accent-blue: #7bb5ec;
+  --grid-line-color: #2c3e50;
+  --border-color: #2c2c30;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.5);
+  --canvas-bg: #1e1e22;
+  --canvas-border: #f5f5f7;
+}
