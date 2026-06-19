@@ -1,0 +1,81 @@
+/* ==========================================================================
+   NIHONGO WRITE - ANIMATIONS KEYFRAMES
+   ========================================================================== */
+
+/* 1. Falling Sakura Petals */
+.sakura-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.sakura-petal {
+  position: absolute;
+  background-color: #ffd1dc;
+  border-radius: 150% 0 150% 150%;
+  opacity: 0.7;
+  transform-origin: left top;
+  animation: fall linear infinite, sway ease-in-out infinite;
+}
+
+body.dark-theme .sakura-petal {
+  background-color: #ff5e7e;
+  opacity: 0.3;
+}
+
+@keyframes fall {
+  0% { top: -10%; }
+  100% { top: 110%; }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(0deg) translateX(0); }
+  50% { transform: rotate(80deg) translateX(80px); }
+}
+
+/* 2. Floating accents */
+.brand-logo {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(5deg); }
+}
+
+/* 3. Pulsing Tracing Node (guided start dots) */
+.stroke-start-node.active {
+  box-shadow: 0 0 0 0 rgba(72, 140, 63, 0.4);
+  animation: pulse-green 1.5s infinite;
+}
+
+@keyframes pulse-green {
+  0% {
+    transform: translate(-50%, -50%) scale(0.95);
+    box-shadow: 0 0 0 0 rgba(72, 140, 63, 0.7);
+  }
+  70% {
+    transform: translate(-50%, -50%) scale(1.1);
+    box-shadow: 0 0 0 8px rgba(72, 140, 63, 0);
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(0.95);
+    box-shadow: 0 0 0 0 rgba(72, 140, 63, 0);
+  }
+}
+
+/* 4. Canvas validation failure shake */
+.shake-element {
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-6px); }
+  20%, 40%, 60%, 80% { transform: translateX(6px); }
+}
